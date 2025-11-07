@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/kznlistprj/static/css/main.b4268eed.css",
+    "main.js": "/kznlistprj/static/js/main.04c3ec5b.js",
+    "index.html": "/kznlistprj/index.html",
+    "main.b4268eed.css.map": "/kznlistprj/static/css/main.b4268eed.css.map",
+    "main.04c3ec5b.js.map": "/kznlistprj/static/js/main.04c3ec5b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b4268eed.css",
+    "static/js/main.04c3ec5b.js"
+  ]
+}
